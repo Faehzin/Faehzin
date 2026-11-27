@@ -13,10 +13,10 @@
 ## Sobre mim
 
 - 🎓 Estudante de engenharia de software
-- 💻 Dev web no dia a dia: Nuxt, TypeScript e MySQL
-- 🎮 Fazendo jogos 2D na Unity com C#
-- 🔐 Estudando segurança da informação
-- 📚 Leitor de carteirinha, sempre com um livro novo
+- 💻 Aprendendo sobre cyber-seg;
+- 🎮 Fazendo jogos 2D na Unity com C#;
+- 📚 Leitor de carteirinha, sempre com um livro novo;
+- Atuando na L1der Autoveículos como desenvolvedor Fullstack.
 
 ## Tecnologias
 
