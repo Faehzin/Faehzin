@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://github.com/Faehzin/FDDQuiz"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Faehzin&repo=FDDQuiz&theme=tokyonight&hide_border=true" alt="FDDQuiz" /></a>
-  <a href="https://github.com/Faehzin/CombateInimigo"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Faehzin&repo=CombateInimigo&theme=tokyonight&hide_border=true" alt="CombateInimigo" /></a>
+  <a href="https://github.com/Faehzin/TavernaAwards"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Faehzin&repo=CombateInimigo&theme=tokyonight&hide_border=true" alt="TavAwards" /></a>
   <a href="https://github.com/Faehzin/MovimentoPlayerUnity-1"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Faehzin&repo=MovimentoPlayerUnity-1&theme=tokyonight&hide_border=true" alt="MovimentoPlayerUnity-1" /></a>
   <a href="https://github.com/Faehzin/CurvasMD2"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Faehzin&repo=CurvasMD2&theme=tokyonight&hide_border=true" alt="CurvasMD2" /></a>
 </p>
